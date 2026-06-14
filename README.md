@@ -15,7 +15,7 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 
 ---
 
-> 🟢 **Active project** — still in development and kept up to date with new Blue Archive versions.
+> 🟢 **Active project** — still in development and kept up to date with new GAME versions.
 
 > [!WARNING]
 > Educational / personal use only. Modding an online game breaks its ToS and **can get you banned**. Use at your own risk. Not affiliated with NEXON or Yostar.
