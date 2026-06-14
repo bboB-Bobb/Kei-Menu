@@ -19,12 +19,12 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 
 | Combat | Battle | Visual / QoL |
 |--------|--------|--------------|
-| God Mode (+ summons) | Instant Win | Camera FOV |
+| God Mode | Instant Win | Camera FOV |
 | Instant Kill | Auto-Kill Enemy | FPS Unlock |
 | Infinite Summon Duration | Force Crit | Global Speed |
 | No Skill Cost | Damage Multiplier | Battle Speed |
 | Dumb Enemy | Heal Multiplier | Skip Dialogue |
-| Stat Editor (per-student + roster) | Skip Battle Summary | |
+| Stat Editor | Skip Battle Summary | |
 
 ## Get a key
 
