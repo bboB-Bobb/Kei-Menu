@@ -6,11 +6,16 @@
 
 **Blue Archive (PC-GLOBAL) mod menu — free, device-locked key.**
 
+![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
+[![Latest release](https://img.shields.io/github/v/release/bboB-Bobb/Kei-Menu?style=flat-square&color=3dc0e8)](https://github.com/bboB-Bobb/Kei-Menu/releases/latest)
+
 by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://www.youtube.com/@bboB-Bobb)
 
 </div>
 
 ---
+
+> 🟢 **Active project** — still in development and kept up to date with new Blue Archive versions.
 
 > [!WARNING]
 > Educational / personal use only. Modding an online game breaks its ToS and **can get you banned**. Use at your own risk. Not affiliated with NEXON or Yostar.
@@ -36,7 +41,7 @@ Keys are locked to your device for **24 hours**. Site: **https://kei-keisystem.v
 
 ## Usage
 
-1. **Download** the latest release (`Loader.exe`, `Cheat.dll`, `kei.dat`) from [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest) and keep them in the same folder.
+1. **Download** the latest `Loader.exe`, `Cheat.dll`, and `kei.dat` from [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest) and keep them in the same folder.
 2. Run **`Loader.exe`** as admin — it launches the game, injects, and cleans up on exit.
 3. **`Insert`** — toggle menu. **`End`** — panic (off).
 
