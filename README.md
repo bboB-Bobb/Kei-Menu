@@ -4,10 +4,12 @@
 
 # Kei
 
-**Blue Archive (PC-GLOBAL) mod menu — free & fully offline.**
+**Blue Archive (PC-GLOBAL) mod menu.**
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
 [![Latest release](https://img.shields.io/github/v/release/bboB-Bobb/Kei-Menu?style=flat-square&color=3dc0e8)](https://github.com/bboB-Bobb/Kei-Menu/releases/latest)
+
+🌐 **[kei-menu.vercel.app](https://kei-menu.vercel.app/)**
 
 by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://www.youtube.com/@bboB-Bobb)
 
@@ -40,11 +42,11 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 
 ## Usage
 
-1. **Download** the latest `Loader.exe` and `Cheat.dll` from [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest) and keep them in the same folder.
+1. **Download** the latest `Loader.exe` and `Cheat.dll` from [kei-menu.vercel.app](https://kei-menu.vercel.app/) (or [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest)) and keep them in the same folder.
 2. Run **`Loader.exe`** as admin — it launches the game through Steam, injects once it's running, and cleans everything up when you close the game.
 3. **`Insert`** — toggle menu. **`End`** — panic (disable everything).
 
-> No key, no login, no account — it runs fully offline. Always use the **latest release**: the menu auto-disables on an unsupported game version.
+> No key, no login, no account needed. Always use the **latest release**: the menu auto-disables on an unsupported game version.
 
 ## Support
 
