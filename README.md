@@ -4,7 +4,7 @@
 
 # Kei
 
-**Blue Archive (PC-GLOBAL) mod menu — free, device-locked key.**
+**Blue Archive (PC-GLOBAL) mod menu — free & fully offline.**
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
 [![Latest release](https://img.shields.io/github/v/release/bboB-Bobb/Kei-Menu?style=flat-square&color=3dc0e8)](https://github.com/bboB-Bobb/Kei-Menu/releases/latest)
@@ -15,37 +15,36 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 
 ---
 
-> 🟢 **Active project** — still in development and kept up to date with new GAME versions.
+> 🟢 **Active project** — still in development and kept up to date with new game versions.
 
 > [!WARNING]
-> Educational / personal use only. Modding an online game breaks its ToS and **can get you banned**. Use at your own risk. Not affiliated with NEXON or Yostar.
+> Educational / personal use only. Modding an online game breaks its ToS and **can get you banned**. Use it in Story / PvE / solo content only — never in Arena, Total Assault (Raids), Joint Firing Drill, or anything competitive. Use at your own risk. Not affiliated with NEXON or Yostar.
 
 ## Features
 
 | Combat | Battle | Visual / QoL |
 |--------|--------|--------------|
-| God Mode | Instant Win | Camera FOV |
-| Instant Kill | Auto-Kill Enemy | FPS Unlock |
-| Infinite Summon Duration | Force Crit | Global Speed |
-| No Skill Cost | Damage Multiplier | Battle Speed |
-| Dumb Enemy | Heal Multiplier | Skip Dialogue |
-| Stat Editor | Skip Battle Summary | |
+| God Mode | Dumb Enemy | Global Speed |
+| Instant Kill | Auto-Kill Enemy | Battle Speed |
+| Damage Multiplier | Instant Win | Camera FOV |
+| Heal Multiplier | Skip Battle Summary | FPS Unlock |
+| Infinite Summon Duration | Skip Dialogue | |
+| No Skill Cost | | |
+| Stat Editor | | |
+| Force Crit | | |
+| Buff Modifier | | |
 
-## Get a key
+**Buff Modifier** — add/edit/remove stat buffs & debuffs (icons auto-matched to the stat) and real CC / immunity statuses (Stun, Freeze, Charm, Silence, Immortal, Immune to Damage, …) on your own students mid-battle.
 
-1. Open the menu → **Get Key**.
-2. Finish the steps on the site, copy your key.
-3. Paste it in the menu → **Activate**.
-
-Keys are locked to your device for **24 hours**. Site: **https://kei-keisystem.vercel.app/**
+**Settings** — *Banner* and *FPS Counter* toggles keep the Kei banner and/or an FPS counter on screen when the menu is closed; both persist.
 
 ## Usage
 
-1. **Download** the latest `Loader.exe`, `Cheat.dll`, and `kei.dat` from [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest) and keep them in the same folder.
-2. Run **`Loader.exe`** as admin — it launches the game, injects, and cleans up on exit.
-3. **`Insert`** — toggle menu. **`End`** — panic (off).
+1. **Download** the latest `Loader.exe` and `Cheat.dll` from [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest) and keep them in the same folder.
+2. Run **`Loader.exe`** as admin — it launches the game through Steam, injects once it's running, and cleans everything up when you close the game.
+3. **`Insert`** — toggle menu. **`End`** — panic (disable everything).
 
-> Always run the **latest release** — outdated builds are blocked with an "update required" message, and the menu auto-disables on an unsupported game version.
+> No key, no login, no account — it runs fully offline. Always use the **latest release**: the menu auto-disables on an unsupported game version.
 
 ## Support
 
