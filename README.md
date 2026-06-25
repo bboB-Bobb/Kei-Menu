@@ -17,10 +17,10 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 
 ---
 
-> 🟢 **Active project** — still in development and kept up to date with new game versions.
+> 🟢 **Active project.** Still in development and kept up to date with new game versions.
 
 > [!WARNING]
-> Educational / personal use only. Modding an online game breaks its ToS and **can get you banned**. Use it in Story / PvE / solo content only — never in Arena, Total Assault (Raids), Joint Firing Drill, or anything competitive. Use at your own risk. Not affiliated with NEXON or Yostar.
+> Educational / personal use only. Modding an online game breaks its ToS and **can get you banned**. Use it in Story / PvE / solo content only, never in Arena, Total Assault (Raids), Joint Firing Drill, or anything competitive. Use at your own risk. Not affiliated with NEXON or Yostar.
 
 ## Features
 
@@ -36,15 +36,15 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 | Force Crit | | |
 | Buff Modifier | | |
 
-**Buff Modifier** — add/edit/remove stat buffs & debuffs (icons auto-matched to the stat) and real CC / immunity statuses (Stun, Freeze, Charm, Silence, Immortal, Immune to Damage, …) on your own students mid-battle.
+**Buff Modifier**: add/edit/remove stat buffs & debuffs (icons auto-matched to the stat) and real CC / immunity statuses (Stun, Freeze, Charm, Silence, Immortal, Immune to Damage, …) on your own students mid-battle.
 
-**Settings** — *Banner* and *FPS Counter* toggles keep the Kei banner and/or an FPS counter on screen when the menu is closed; both persist.
+**Settings**: *Banner* and *FPS Counter* toggles keep the Kei banner and/or an FPS counter on screen when the menu is closed; both persist.
 
 ## Usage
 
 1. **Download** the latest `Loader.exe` and `Cheat.dll` from [kei-menu.vercel.app](https://kei-menu.vercel.app/) (or [Releases](https://github.com/bboB-Bobb/Kei-Menu/releases/latest)) and keep them in the same folder.
-2. Run **`Loader.exe`** as admin — it launches the game through Steam, injects once it's running, and cleans everything up when you close the game.
-3. **`Insert`** — toggle menu. **`End`** — panic (disable everything).
+2. Run **`Loader.exe`** as admin. It launches the game through Steam, injects once it's running, and cleans everything up when you close the game.
+3. **`Insert`** toggles the menu. **`End`** is panic (disable everything).
 
 > No key, no login, no account needed. Always use the **latest release**: the menu auto-disables on an unsupported game version.
 
