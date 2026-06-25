@@ -46,7 +46,7 @@ by **Hare** · [@bboB-Bobb](https://github.com/bboB-Bobb) · [YouTube](https://w
 2. Run **`Loader.exe`** as admin. It launches the game through Steam, injects once it's running, and cleans everything up when you close the game.
 3. **`Insert`** toggles the menu. **`End`** is panic (disable everything).
 
-> No key, no login, no account needed. Always use the **latest release**: the menu auto-disables on an unsupported game version.
+> Always use the **latest release**: the menu auto-disables on an unsupported game version.
 
 ## Support
 
