@@ -4,7 +4,7 @@
 
 # Kei
 
-**Blue Archive (PC-GLOBAL) mod menu.**
+**Blue Archive (PC-GLOBAL) cheat menu.**
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
 [![Latest release](https://img.shields.io/github/v/release/bboB-Bobb/Kei-Menu?style=flat-square&color=3dc0e8)](https://github.com/bboB-Bobb/Kei-Menu/releases/latest)
